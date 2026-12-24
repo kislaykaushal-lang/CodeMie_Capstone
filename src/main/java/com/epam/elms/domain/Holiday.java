@@ -8,5 +8,6 @@ import java.time.LocalDate;
 public class Holiday extends BaseEntity {
     @Column(name = "holiday_date", nullable = false, unique = true)
     public LocalDate date;
+    @Column(nullable = false, length = 100)
     public String name;
 }
